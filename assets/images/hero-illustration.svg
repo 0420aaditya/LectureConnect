@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" role="img" aria-labelledby="t"><title id="t">A student and a lecturer meeting beside a booking calendar</title>
+<rect width="520" height="380" rx="24" fill="#E3F4F6"/>
+<rect x="150" y="48" width="220" height="150" rx="14" fill="#fff" stroke="#087E87" stroke-width="3"/>
+<rect x="150" y="48" width="220" height="34" rx="14" fill="#087E87"/>
+<g fill="#E3F4F6" stroke="#9BD3D8"><rect x="168" y="100" width="34" height="26" rx="5"/><rect x="212" y="100" width="34" height="26" rx="5"/><rect x="256" y="100" width="34" height="26" rx="5" fill="#FF9F43" stroke="#FF9F43"/><rect x="300" y="100" width="34" height="26" rx="5"/><rect x="168" y="140" width="34" height="26" rx="5"/><rect x="212" y="140" width="34" height="26" rx="5"/><rect x="256" y="140" width="34" height="26" rx="5"/></g>
+<circle cx="140" cy="262" r="30" fill="#343A40"/><path d="M80 372c0-48 26-78 60-78s60 30 60 78z" fill="#1E9FAB"/>
+<circle cx="390" cy="262" r="30" fill="#343A40"/><path d="M330 372c0-48 26-78 60-78s60 30 60 78z" fill="#087E87"/>
+<rect x="212" y="278" width="96" height="44" rx="12" fill="#fff" stroke="#087E87" stroke-width="3"/><path d="M232 300l12 12 24-24" fill="none" stroke="#2E7D32" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

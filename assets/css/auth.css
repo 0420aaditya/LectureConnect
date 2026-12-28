@@ -1,0 +1,13 @@
+/* Login, registration and password pages */
+body.auth { background: #fff; }
+.auth-shell { min-height: 100vh; display: grid; grid-template-columns: minmax(300px, 5fr) 7fr; }
+.auth-brand { background: var(--lc-primary-dark); color: #fff; padding: 2.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; }
+.auth-logo { color: #fff; font-weight: 700; font-size: 1.25rem; text-decoration: none; display: flex; align-items: center; gap: .6rem; }
+.auth-logo:hover { color: #fff; }
+.auth-brand h2 { color: #fff; font-size: 2rem; max-width: 16ch; margin-bottom: 1.5rem; }
+.auth-points { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; }
+.auth-points i { background: rgba(255,255,255,.18); width: 34px; height: 34px; border-radius: 50%; display: inline-grid; place-items: center; margin-right: .6rem; }
+.auth-main { display: grid; place-items: center; padding: 2rem 1rem; background: var(--lc-bg); }
+.auth-card { width: 100%; max-width: 520px; background: #fff; border: 1px solid var(--lc-border); border-radius: 16px; padding: 2rem; }
+.auth-card h1 { font-size: 1.75rem; }
+.auth-sub { color: var(--lc-muted); }
